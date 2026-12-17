@@ -1,0 +1,7 @@
+{"id": "capital-france", "output": "Paris", "latency_ms": 420, "input_tokens": 120, "output_tokens": 8}
+{"id": "capital-france", "output": "Paris.", "latency_ms": 455, "input_tokens": 120, "output_tokens": 8}
+{"id": "capital-france", "output": "The capital is Paris", "latency_ms": 610, "input_tokens": 120, "output_tokens": 14}
+{"id": "study-tip", "output": "Use spaced repetition and active recall every day.", "latency_ms": 890, "input_tokens": 240, "output_tokens": 32}
+{"id": "study-tip", "output": "Try spaced repetition with recall practice.", "latency_ms": 845, "input_tokens": 240, "output_tokens": 28}
+{"id": "math-sum", "output": "42", "latency_ms": 300, "input_tokens": 90, "output_tokens": 4}
+{"id": "fencing-weapon", "output": "foil", "latency_ms": 380, "input_tokens": 110, "output_tokens": 6}
