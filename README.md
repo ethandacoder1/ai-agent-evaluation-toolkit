@@ -1,5 +1,7 @@
 # AI Agent Evaluation Toolkit
 
+[![Tests](https://github.com/ethandacoder1/ai-agent-evaluation-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/ethandacoder1/ai-agent-evaluation-toolkit/actions/workflows/tests.yml)
+
 Offline deterministic scoring of recorded LLM and agent outputs. The
 toolkit reads cases and predictions from JSON or JSONL files and scores
 them with stated rules: normalized exact match, required-keyword
@@ -45,7 +47,7 @@ measurement. Standard-library Python, no dependencies, Python 3.10+.
   telemetry coverage. p95 uses the nearest-rank method: with fewer than
   20 reported values, p95 is simply the maximum, and the report says so
   instead of implying precision the sample does not have.
-- Repeatability groups repeated runs by case, model, and config label,
+- Repeatability groups runs by case, model identity, and configuration identity. Configuration identity distinguishes missing values, string labels, and structured objects,
   and reports how often runs in a group agree with the most common
   normalized answer. Singleton groups are excluded from the mean. This
   is output stability, not correctness: runs can agree on a wrong answer.
@@ -239,6 +241,22 @@ print(report["cost"])  # state, estimated_total_usd, known_subtotal_usd
 Omit the prices and cost is unavailable rather than zero. Pass
 `strict_exact_match=True` for raw-string comparison.
 
+## Worked experiment (synthetic)
+
+`experiments/` contains a reproducible fault-injection experiment: 36
+designed cases across factual, numeric, negation, format, and keyword
+categories, answered by two transparent rule-based configurations, one
+careful and one deliberately regressed with dropped cases and missing
+telemetry. It is not a real LLM benchmark and no model was called. The
+careful configuration scores 90.0% normalized exact match (27/30) and
+passes all five example gates; the regressed one scores 7.4% (2/27) on
+the cases it emitted, fails three gates, and leaves the latency and cost
+gates indeterminate because its telemetry is partial. Comparing it
+against the careful baseline refuses aggregate deltas, since dropped
+cases make the workloads incomparable. Design, reproduction commands,
+full results, and the places where the metrics judge wrongly are in
+[experiments/EXPERIMENT.md](experiments/EXPERIMENT.md).
+
 ## How it works
 
 ```text
@@ -310,8 +328,6 @@ repository.
 
 - Confidence intervals for accuracy on small case sets.
 - Per-run latency and cost rows in CSV export.
-- A reproducible worked example: a recorded-output dataset with a
-  baseline report and a comparison, so the full loop can be rerun.
 
 ## License
 
