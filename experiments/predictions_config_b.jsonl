@@ -1,0 +1,32 @@
+{"id": "capital-france", "output": "The answer is Paris", "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "largest-planet", "output": "The answer is Jupiter", "latency_ms": 604, "input_tokens": 19, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "water-symbol", "output": "The answer is H2O", "latency_ms": 579, "input_tokens": 18, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "author-hamlet", "output": "William", "latency_ms": 436, "input_tokens": 13, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "nyc-full-name", "output": "The answer is NYC", "input_tokens": 17, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "currency-japan", "output": "The answer is Yen", "latency_ms": 564, "input_tokens": 17, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "fencing-weapon", "output": "The answer is épée", "latency_ms": 840, "input_tokens": 31, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "sum-17-25", "output": "The answer is forty two", "latency_ms": 476, "input_tokens": 12, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "product-8-9", "output": "The answer is 72", "input_tokens": 11, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "distance-km", "output": "5", "latency_ms": 525, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "mass-kg", "output": "2", "latency_ms": 515, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "pi-two-decimals", "output": "3", "latency_ms": 525, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "half-decimal", "output": "0", "input_tokens": 15, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "below-zero", "output": "5 degrees", "latency_ms": 677, "input_tokens": 24, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "paris-italy", "output": "Paris is in Italy", "latency_ms": 599, "input_tokens": 19, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "water-flammable", "output": "Water is flammable", "latency_ms": 589, "input_tokens": 19, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "penguins-fly", "output": "Penguins can fly", "input_tokens": 17, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "nine-prime", "output": "9 is prime", "latency_ms": 549, "input_tokens": 17, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "earth-flat", "output": "Earth is flat", "latency_ms": 584, "input_tokens": 19, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "spiders-insects", "output": "Spiders are insects", "latency_ms": 594, "input_tokens": 19, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "date-iso", "output": "2026/01/05", "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "code-uppercase", "output": "abc123", "latency_ms": 402, "input_tokens": 11, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "list-colors", "output": "red, green", "latency_ms": 613, "input_tokens": 21, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "yes-only", "output": "Yes, that is correct", "latency_ms": 417, "input_tokens": 9, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "json-status", "output": "status ok", "input_tokens": 20, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "phone-format", "output": "5550100", "latency_ms": 687, "input_tokens": 25, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "initials-format", "output": "EZ", "latency_ms": 731, "input_tokens": 28, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "study-tip", "output": "Use spaced repetition.", "latency_ms": 421, "input_tokens": 10, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "photosynthesis", "output": "Plants use sunlight.", "input_tokens": 10, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "fencing-safety", "output": "Wear a mask.", "latency_ms": 485, "input_tokens": 14, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "water-cycle", "output": "Evaporation lifts water vapor.", "latency_ms": 441, "output_tokens": 8, "model": "synthetic-rule-based", "config": "config-b-regressed"}
+{"id": "healthy-sleep", "output": "Keep a consistent schedule.", "latency_ms": 446, "input_tokens": 11, "output_tokens": 7, "model": "synthetic-rule-based", "config": "config-b-regressed"}

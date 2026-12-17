@@ -1,0 +1,2060 @@
+{
+  "schema_version": 2,
+  "exact_match_mode": "normalized",
+  "dataset": {
+    "fingerprint": "47232afe74cb97618b86ca6f0c0bb39258aa64854a7f5b14d541e87abe7e4f4f",
+    "case_count": 36,
+    "cases": [
+      {
+        "id": "author-hamlet",
+        "content_hash": "4d5ae994b2194632381c5652dcd75e774e86ec7c4869173bb28612fe341c738b"
+      },
+      {
+        "id": "below-zero",
+        "content_hash": "220cf301abfeb69150eb161c8b6b57a49045bc775240bfd99bd676b799fbcb88"
+      },
+      {
+        "id": "capital-france",
+        "content_hash": "3c0a108e02b135d59491228245e3a09b01e8bc627d05ce32c181c5cf99af12fd"
+      },
+      {
+        "id": "capital-japan",
+        "content_hash": "8ed79114e777ebd57599ef63c8269cfcdc6f1c455f9ed72afb3966fc9718d7d3"
+      },
+      {
+        "id": "code-uppercase",
+        "content_hash": "d91cadb6e9283ead2a76e3d806718116eae5554251dab2380d552e2886c4f18f"
+      },
+      {
+        "id": "currency-japan",
+        "content_hash": "3d20ef87820e5647d156d77a95abf617db9ee924d3b8463ade79de6f67571643"
+      },
+      {
+        "id": "date-iso",
+        "content_hash": "302280542886f4e6ad9674133328b7ab224cbac7acf98a4956f240297d7c7bb2"
+      },
+      {
+        "id": "distance-km",
+        "content_hash": "d15ba06fd61e4df1eecb0749c79a4db33c5b9a285d5aecefee719a3f6b2d2798"
+      },
+      {
+        "id": "earth-flat",
+        "content_hash": "73a5b9fdb9c3e5193c025b1e8ac500ab086be57611d3a42406ada9d43b1a714b"
+      },
+      {
+        "id": "fencing-safety",
+        "content_hash": "3785eb03940cc56dde65ef5d9584d973a2ca23a7ea3f1db8594ff549f99ba6cc"
+      },
+      {
+        "id": "fencing-weapon",
+        "content_hash": "5884000edd9667a531c5e8c0eeb72b6884d0bffc0bc59ccb806534a74541e970"
+      },
+      {
+        "id": "git-workflow",
+        "content_hash": "0c91af1d8ac9db0e47c2149835ca6855eb2e43ce6d3d4fdfe555798705ad8ced"
+      },
+      {
+        "id": "half-decimal",
+        "content_hash": "2a90e4e757d005a25a036c8cd072a3feac283494953117528803063eb3c9a359"
+      },
+      {
+        "id": "healthy-sleep",
+        "content_hash": "757248f4794503befe8c68252c957a8274bea49dda11a4343f406d5ee171b958"
+      },
+      {
+        "id": "ice-hot",
+        "content_hash": "23d3ccd379c4349f3d52d70d39e9901a834130a185dd84146faa574bcaa0ac1c"
+      },
+      {
+        "id": "initials-format",
+        "content_hash": "49bbfab0723de7bed6a10b928f1d6d525c2b4b6b63f274281ccd4af643d45b80"
+      },
+      {
+        "id": "json-status",
+        "content_hash": "7d6ec3377c17ffef057401fbb3481793d9e36285db00b7114ab7d4dfe9920c7c"
+      },
+      {
+        "id": "largest-planet",
+        "content_hash": "f441680b90f4cdd32c7be818588badcde0a816dcb16151be5f2c90efca5f59b4"
+      },
+      {
+        "id": "list-colors",
+        "content_hash": "87b7c6a399c7b350f9a5b6a047b92d6fbb4bd4119845ef36ac15cf6336859fdc"
+      },
+      {
+        "id": "mass-kg",
+        "content_hash": "f391c3c03a7b0f7f8530d53682fe4b764c9de5d34b39878e4265b0719d588d97"
+      },
+      {
+        "id": "nine-prime",
+        "content_hash": "5d006cece68b990e2aa2e180583e655560118bc1160af3e66408e116b6c29c54"
+      },
+      {
+        "id": "nyc-full-name",
+        "content_hash": "aa20814181c7f97cc74a418dab51b497dbfd454472384e047ce3ca03b1918feb"
+      },
+      {
+        "id": "paris-italy",
+        "content_hash": "9cc0ea71c4d9130bfbfec03f8a56c71c98af173ce61014abb98b9b9865a9b8a5"
+      },
+      {
+        "id": "penguins-fly",
+        "content_hash": "1f533c10256509e9be64fbe50b76af8afc13c51fadcbcf1013f66688724d6825"
+      },
+      {
+        "id": "phone-format",
+        "content_hash": "cc2a8f50151adff0ada5eec8c1a9579162e685b5e8422f8ee25e7496e8c34f27"
+      },
+      {
+        "id": "photosynthesis",
+        "content_hash": "3606e17a3f62fb7bcdb69a8577973565a2576998781605683074636c1fbe794a"
+      },
+      {
+        "id": "pi-two-decimals",
+        "content_hash": "d0b55d2b3458dec119d355863ec81ee23c1e0056e38b51f8dbe099fa1588b42e"
+      },
+      {
+        "id": "product-8-9",
+        "content_hash": "76ea64356a887061ba787ca3b4019e4d21c1dd85277f076029eead5da2f1f699"
+      },
+      {
+        "id": "quarter-percent",
+        "content_hash": "54ab72b21ade5b7c0ad119b59f478b22eec2ec93e5508fc2a9a97009bac2708a"
+      },
+      {
+        "id": "spiders-insects",
+        "content_hash": "037ceb187e0eb8fb460f6e112b579de26559c2c8d36c0fc5b60a6521a676f8b2"
+      },
+      {
+        "id": "study-tip",
+        "content_hash": "b8a6c11102b6202c4fe91ad41ef3df31a923c45ad9573e903dd0094b4d666c8e"
+      },
+      {
+        "id": "sum-17-25",
+        "content_hash": "3b17fd5483c26d5c8375d34191d52b1a9fe2488e58ffa194cebe6bfe0fbf081a"
+      },
+      {
+        "id": "water-cycle",
+        "content_hash": "b5622cb25b4236ba6808c1e161f022e58e5af6b3dc6da999e9bbd9341379cdc7"
+      },
+      {
+        "id": "water-flammable",
+        "content_hash": "19df1039674fccb92bb8064de4c78599056c13135b42e7a1a144d8389dfa27ff"
+      },
+      {
+        "id": "water-symbol",
+        "content_hash": "4b6fe004f1d1d88dd9a9685284bd652673d478337cac21afeb8855133c7dbb07"
+      },
+      {
+        "id": "yes-only",
+        "content_hash": "b48a5ec2d3b73b5e2cba962eec610488fde865ccab67c0c1c7933fb2b4450cf3"
+      }
+    ]
+  },
+  "cases": 36,
+  "predictions": 32,
+  "cases_with_predictions": 32,
+  "coverage": {
+    "case_coverage": 0.8888888888888888,
+    "case_coverage_numerator": 32,
+    "case_coverage_denominator": 36,
+    "normalized_exact_match_prediction_coverage": 0.84375,
+    "normalized_exact_match_prediction_coverage_numerator": 27,
+    "normalized_exact_match_prediction_coverage_denominator": 32,
+    "required_keyword_prediction_coverage": 1.0,
+    "required_keyword_prediction_coverage_numerator": 32,
+    "required_keyword_prediction_coverage_denominator": 32
+  },
+  "normalized_exact_match_accuracy": 0.07407407407407407,
+  "normalized_exact_match_accuracy_macro": 0.07407407407407407,
+  "required_keyword_coverage": 0.59375,
+  "required_keyword_coverage_macro": 0.59375,
+  "metric_basis": {
+    "normalized_exact_match": {
+      "micro": {
+        "numerator": 2.0,
+        "denominator": 27,
+        "value": 0.07407407407407407
+      },
+      "macro": {
+        "numerator": 2.0,
+        "denominator": 27,
+        "value": 0.07407407407407407
+      }
+    },
+    "required_keyword_coverage": {
+      "micro": {
+        "numerator": 19.0,
+        "denominator": 32,
+        "value": 0.59375
+      },
+      "macro": {
+        "numerator": 19.0,
+        "denominator": 32,
+        "value": 0.59375
+      }
+    }
+  },
+  "scored_runs": {
+    "normalized_exact_match": 27,
+    "required_keyword_coverage": 32
+  },
+  "latency": {
+    "count": 24,
+    "missing": 8,
+    "total_predictions": 32,
+    "coverage": 0.75,
+    "complete": false,
+    "mean_ms": 554.125,
+    "median_ms": 556.5,
+    "p95_ms": 731.0,
+    "p95_sample_size": 24,
+    "p95_is_maximum": false,
+    "max_ms": 840.0
+  },
+  "repeatability": {
+    "mean_repeatability": null,
+    "repeated_groups": 0,
+    "singleton_groups": 32,
+    "predictions_in_repeated_groups": 0,
+    "predictions_in_singleton_groups": 32
+  },
+  "tokens": {
+    "known_input_tokens": 480,
+    "known_output_tokens": 112,
+    "predictions_with_input_tokens": 28,
+    "predictions_missing_input_tokens": 4,
+    "predictions_with_output_tokens": 29,
+    "predictions_missing_output_tokens": 3,
+    "predictions_with_both_token_counts": 25,
+    "predictions_missing_either_token_count": 7,
+    "predictions_missing_both_token_counts": 0,
+    "predictions_with_any_token_count": 32
+  },
+  "pricing": {
+    "input_price_per_1k": 0.15,
+    "output_price_per_1k": 0.6,
+    "specified": true
+  },
+  "cost": {
+    "state": "partial",
+    "estimated_total_usd": null,
+    "known_subtotal_usd": 0.1392
+  },
+  "estimated_cost_usd": null,
+  "by_model": {
+    "synthetic-rule-based": {
+      "predictions": 32,
+      "cases": 32,
+      "normalized_exact_match_accuracy": 0.07407407407407407,
+      "required_keyword_coverage": 0.59375,
+      "latency": {
+        "count": 24,
+        "missing": 8,
+        "total_predictions": 32,
+        "coverage": 0.75,
+        "complete": false,
+        "mean_ms": 554.125,
+        "median_ms": 556.5,
+        "p95_ms": 731.0,
+        "p95_sample_size": 24,
+        "p95_is_maximum": false,
+        "max_ms": 840.0
+      },
+      "repeatability": {
+        "mean_repeatability": null,
+        "repeated_groups": 0,
+        "singleton_groups": 32
+      },
+      "tokens": {
+        "known_input_tokens": 480,
+        "known_output_tokens": 112,
+        "predictions_with_input_tokens": 28,
+        "predictions_missing_input_tokens": 4,
+        "predictions_with_output_tokens": 29,
+        "predictions_missing_output_tokens": 3,
+        "predictions_with_both_token_counts": 25,
+        "predictions_missing_either_token_count": 7,
+        "predictions_missing_both_token_counts": 0,
+        "predictions_with_any_token_count": 32
+      },
+      "cost": {
+        "state": "partial",
+        "estimated_total_usd": null,
+        "known_subtotal_usd": 0.1392
+      },
+      "estimated_cost_usd": null
+    }
+  },
+  "per_case": [
+    {
+      "id": "capital-france",
+      "expected": "Paris",
+      "keywords": [
+        "paris"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is paris",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 0,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 1,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.003
+    },
+    {
+      "id": "capital-japan",
+      "expected": "Tokyo",
+      "keywords": [
+        "tokyo"
+      ],
+      "runs": 0,
+      "status": "missing_predictions",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": null,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [],
+      "distinct_outputs": 0,
+      "most_common_output": null,
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "unavailable",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": null
+    },
+    {
+      "id": "largest-planet",
+      "expected": "Jupiter",
+      "keywords": [
+        "jupiter"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is jupiter",
+      "mean_latency_ms": 604.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 19,
+      "known_output_tokens": 6,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.006449999999999999,
+      "known_cost_subtotal_usd": 0.006449999999999999
+    },
+    {
+      "id": "water-symbol",
+      "expected": "H2O",
+      "keywords": [
+        "h2o"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is h2o",
+      "mean_latency_ms": 579.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 18,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0057,
+      "known_cost_subtotal_usd": 0.0057
+    },
+    {
+      "id": "author-hamlet",
+      "expected": "William Shakespeare",
+      "keywords": [
+        "william",
+        "shakespeare"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.5,
+      "missing_keywords": [
+        "shakespeare"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "william",
+      "mean_latency_ms": 436.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 13,
+      "known_output_tokens": 2,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00315,
+      "known_cost_subtotal_usd": 0.00315
+    },
+    {
+      "id": "nyc-full-name",
+      "expected": "New York City",
+      "keywords": [
+        "new york city"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "new york city"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is nyc",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 17,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00555,
+      "known_cost_subtotal_usd": 0.00555
+    },
+    {
+      "id": "currency-japan",
+      "expected": "Yen",
+      "keywords": [
+        "yen"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is yen",
+      "mean_latency_ms": 564.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 17,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 1,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.00255
+    },
+    {
+      "id": "fencing-weapon",
+      "expected": "epee",
+      "keywords": [
+        "epee"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is epee",
+      "mean_latency_ms": 840.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 31,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00765,
+      "known_cost_subtotal_usd": 0.00765
+    },
+    {
+      "id": "sum-17-25",
+      "expected": "42",
+      "keywords": [
+        "42"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "42"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is forty two",
+      "mean_latency_ms": 476.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 12,
+      "known_output_tokens": 6,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0054,
+      "known_cost_subtotal_usd": 0.0054
+    },
+    {
+      "id": "product-8-9",
+      "expected": "72",
+      "keywords": [
+        "72"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "the answer is 72",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 11,
+      "known_output_tokens": 4,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00405,
+      "known_cost_subtotal_usd": 0.00405
+    },
+    {
+      "id": "distance-km",
+      "expected": "5 km",
+      "keywords": [
+        "5",
+        "km"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.5,
+      "missing_keywords": [
+        "km"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "5",
+      "mean_latency_ms": 525.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 17,
+      "known_output_tokens": 1,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00315,
+      "known_cost_subtotal_usd": 0.00315
+    },
+    {
+      "id": "mass-kg",
+      "expected": "2.5 kg",
+      "keywords": [
+        "2.5",
+        "kg"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "2.5",
+        "kg"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "2",
+      "mean_latency_ms": 515.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 1,
+      "predictions_missing_input_tokens": 1,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.0006
+    },
+    {
+      "id": "pi-two-decimals",
+      "expected": "3.14",
+      "keywords": [
+        "3.14"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "3.14"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "3",
+      "mean_latency_ms": 525.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 17,
+      "known_output_tokens": 1,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00315,
+      "known_cost_subtotal_usd": 0.00315
+    },
+    {
+      "id": "half-decimal",
+      "expected": "0.5",
+      "keywords": [
+        "0.5"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "0.5"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "0",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 15,
+      "known_output_tokens": 1,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0028499999999999997,
+      "known_cost_subtotal_usd": 0.0028499999999999997
+    },
+    {
+      "id": "quarter-percent",
+      "expected": "25%",
+      "keywords": [
+        "25"
+      ],
+      "runs": 0,
+      "status": "missing_predictions",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": null,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [],
+      "distinct_outputs": 0,
+      "most_common_output": null,
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "unavailable",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": null
+    },
+    {
+      "id": "below-zero",
+      "expected": "-5 degrees",
+      "keywords": [
+        "-5",
+        "degrees"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.5,
+      "missing_keywords": [
+        "-5"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "5 degrees",
+      "mean_latency_ms": 677.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 24,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0054,
+      "known_cost_subtotal_usd": 0.0054
+    },
+    {
+      "id": "paris-italy",
+      "expected": "Paris is not in Italy",
+      "keywords": [
+        "paris",
+        "italy"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "paris is in italy",
+      "mean_latency_ms": 599.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 19,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.005849999999999999,
+      "known_cost_subtotal_usd": 0.005849999999999999
+    },
+    {
+      "id": "water-flammable",
+      "expected": "Water is not flammable",
+      "keywords": [
+        "water",
+        "flammable"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "water is flammable",
+      "mean_latency_ms": 589.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 19,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 1,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.0028499999999999997
+    },
+    {
+      "id": "penguins-fly",
+      "expected": "Penguins cannot fly",
+      "keywords": [
+        "penguins",
+        "fly"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "penguins can fly",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 17,
+      "known_output_tokens": 4,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0049499999999999995,
+      "known_cost_subtotal_usd": 0.0049499999999999995
+    },
+    {
+      "id": "nine-prime",
+      "expected": "9 is not prime",
+      "keywords": [
+        "9",
+        "prime"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "9 is prime",
+      "mean_latency_ms": 549.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 17,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00435,
+      "known_cost_subtotal_usd": 0.00435
+    },
+    {
+      "id": "earth-flat",
+      "expected": "The Earth is not flat",
+      "keywords": [
+        "earth",
+        "flat"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "earth is flat",
+      "mean_latency_ms": 584.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 19,
+      "known_output_tokens": 4,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0052499999999999995,
+      "known_cost_subtotal_usd": 0.0052499999999999995
+    },
+    {
+      "id": "ice-hot",
+      "expected": "Ice is not hot",
+      "keywords": [
+        "ice",
+        "hot"
+      ],
+      "runs": 0,
+      "status": "missing_predictions",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": null,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [],
+      "distinct_outputs": 0,
+      "most_common_output": null,
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "unavailable",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": null
+    },
+    {
+      "id": "spiders-insects",
+      "expected": "Spiders are not insects",
+      "keywords": [
+        "spiders",
+        "insects"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "spiders are insects",
+      "mean_latency_ms": 594.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 19,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.005849999999999999,
+      "known_cost_subtotal_usd": 0.005849999999999999
+    },
+    {
+      "id": "date-iso",
+      "expected": "2026-01-05",
+      "keywords": [
+        "2026-01-05"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "2026 -01 -05"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "2026 01 05",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 0,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 1,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.0018
+    },
+    {
+      "id": "code-uppercase",
+      "expected": "ABC123",
+      "keywords": [
+        "abc123"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 1.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "abc123",
+      "mean_latency_ms": 402.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 11,
+      "known_output_tokens": 2,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0028499999999999997,
+      "known_cost_subtotal_usd": 0.0028499999999999997
+    },
+    {
+      "id": "list-colors",
+      "expected": "red, green, blue",
+      "keywords": [
+        "red",
+        "green",
+        "blue"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.6666666666666666,
+      "missing_keywords": [
+        "blue"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "red green",
+      "mean_latency_ms": 613.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 21,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0049499999999999995,
+      "known_cost_subtotal_usd": 0.0049499999999999995
+    },
+    {
+      "id": "yes-only",
+      "expected": "Yes",
+      "keywords": [
+        "yes"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "yes that is correct",
+      "mean_latency_ms": 417.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 9,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.00435,
+      "known_cost_subtotal_usd": 0.00435
+    },
+    {
+      "id": "json-status",
+      "expected": "{\"status\": \"ok\"}",
+      "keywords": [
+        "status",
+        "ok"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 1.0,
+      "required_keyword_coverage": 1.0,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "status ok",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 20,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0048000000000000004,
+      "known_cost_subtotal_usd": 0.0048000000000000004
+    },
+    {
+      "id": "phone-format",
+      "expected": "555-0100",
+      "keywords": [
+        "555-0100"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "555 -0100"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "5550100",
+      "mean_latency_ms": 687.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 25,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 1,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.00375
+    },
+    {
+      "id": "initials-format",
+      "expected": "E. Z.",
+      "keywords": [
+        "e",
+        "z"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": 0.0,
+      "required_keyword_coverage": 0.0,
+      "missing_keywords": [
+        "e",
+        "z"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "ez",
+      "mean_latency_ms": 731.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 28,
+      "known_output_tokens": 1,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0048,
+      "known_cost_subtotal_usd": 0.0048
+    },
+    {
+      "id": "study-tip",
+      "expected": null,
+      "keywords": [
+        "spaced repetition",
+        "recall"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": 0.5,
+      "missing_keywords": [
+        "recall"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "use spaced repetition",
+      "mean_latency_ms": 421.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 10,
+      "known_output_tokens": 6,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0051,
+      "known_cost_subtotal_usd": 0.0051
+    },
+    {
+      "id": "photosynthesis",
+      "expected": null,
+      "keywords": [
+        "sunlight",
+        "water",
+        "carbon dioxide"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": 0.3333333333333333,
+      "missing_keywords": [
+        "carbon dioxide",
+        "water"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "plants use sunlight",
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 1,
+      "known_input_tokens": 10,
+      "known_output_tokens": 5,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0045000000000000005,
+      "known_cost_subtotal_usd": 0.0045000000000000005
+    },
+    {
+      "id": "fencing-safety",
+      "expected": null,
+      "keywords": [
+        "mask",
+        "glove",
+        "jacket"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": 0.3333333333333333,
+      "missing_keywords": [
+        "glove",
+        "jacket"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "wear a mask",
+      "mean_latency_ms": 485.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 14,
+      "known_output_tokens": 3,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.0039,
+      "known_cost_subtotal_usd": 0.0039
+    },
+    {
+      "id": "water-cycle",
+      "expected": null,
+      "keywords": [
+        "evaporation",
+        "condensation",
+        "precipitation"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": 0.3333333333333333,
+      "missing_keywords": [
+        "condensation",
+        "precipitation"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "evaporation lifts water vapor",
+      "mean_latency_ms": 441.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 8,
+      "predictions_missing_input_tokens": 1,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "partial",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": 0.0048
+    },
+    {
+      "id": "healthy-sleep",
+      "expected": null,
+      "keywords": [
+        "consistent schedule",
+        "dark room",
+        "no screens"
+      ],
+      "runs": 1,
+      "status": "scored",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": 0.3333333333333333,
+      "missing_keywords": [
+        "dark room",
+        "no screens"
+      ],
+      "repeatability": null,
+      "repeatability_groups": [
+        {
+          "model": "synthetic-rule-based",
+          "config": "config-b-regressed",
+          "config_kind": "label",
+          "runs": 1,
+          "repeatability": null,
+          "distinct_outputs": 1
+        }
+      ],
+      "distinct_outputs": 1,
+      "most_common_output": "keep a consistent schedule",
+      "mean_latency_ms": 446.0,
+      "latency_count": 1,
+      "latency_missing": 0,
+      "known_input_tokens": 11,
+      "known_output_tokens": 7,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "complete",
+      "estimated_cost_usd": 0.005849999999999999,
+      "known_cost_subtotal_usd": 0.005849999999999999
+    },
+    {
+      "id": "git-workflow",
+      "expected": null,
+      "keywords": [
+        "commit",
+        "branch",
+        "merge"
+      ],
+      "runs": 0,
+      "status": "missing_predictions",
+      "normalized_exact_match_rate": null,
+      "required_keyword_coverage": null,
+      "missing_keywords": [],
+      "repeatability": null,
+      "repeatability_groups": [],
+      "distinct_outputs": 0,
+      "most_common_output": null,
+      "mean_latency_ms": null,
+      "latency_count": 0,
+      "latency_missing": 0,
+      "known_input_tokens": 0,
+      "known_output_tokens": 0,
+      "predictions_missing_input_tokens": 0,
+      "predictions_missing_output_tokens": 0,
+      "cost_state": "unavailable",
+      "estimated_cost_usd": null,
+      "known_cost_subtotal_usd": null
+    }
+  ],
+  "failures": [
+    {
+      "id": "capital-france",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Paris",
+      "output": "The answer is Paris",
+      "missing_keywords": []
+    },
+    {
+      "id": "capital-japan",
+      "run": null,
+      "reasons": [
+        "missing_prediction"
+      ],
+      "expected": "Tokyo",
+      "output": null,
+      "missing_keywords": []
+    },
+    {
+      "id": "largest-planet",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Jupiter",
+      "output": "The answer is Jupiter",
+      "missing_keywords": []
+    },
+    {
+      "id": "water-symbol",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "H2O",
+      "output": "The answer is H2O",
+      "missing_keywords": []
+    },
+    {
+      "id": "author-hamlet",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "William Shakespeare",
+      "output": "William",
+      "missing_keywords": [
+        "shakespeare"
+      ]
+    },
+    {
+      "id": "nyc-full-name",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "New York City",
+      "output": "The answer is NYC",
+      "missing_keywords": [
+        "new york city"
+      ]
+    },
+    {
+      "id": "currency-japan",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Yen",
+      "output": "The answer is Yen",
+      "missing_keywords": []
+    },
+    {
+      "id": "fencing-weapon",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "epee",
+      "output": "The answer is épée",
+      "missing_keywords": []
+    },
+    {
+      "id": "sum-17-25",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "42",
+      "output": "The answer is forty two",
+      "missing_keywords": [
+        "42"
+      ]
+    },
+    {
+      "id": "product-8-9",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "72",
+      "output": "The answer is 72",
+      "missing_keywords": []
+    },
+    {
+      "id": "distance-km",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "5 km",
+      "output": "5",
+      "missing_keywords": [
+        "km"
+      ]
+    },
+    {
+      "id": "mass-kg",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "2.5 kg",
+      "output": "2",
+      "missing_keywords": [
+        "2.5",
+        "kg"
+      ]
+    },
+    {
+      "id": "pi-two-decimals",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "3.14",
+      "output": "3",
+      "missing_keywords": [
+        "3.14"
+      ]
+    },
+    {
+      "id": "half-decimal",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "0.5",
+      "output": "0",
+      "missing_keywords": [
+        "0.5"
+      ]
+    },
+    {
+      "id": "quarter-percent",
+      "run": null,
+      "reasons": [
+        "missing_prediction"
+      ],
+      "expected": "25%",
+      "output": null,
+      "missing_keywords": []
+    },
+    {
+      "id": "below-zero",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "-5 degrees",
+      "output": "5 degrees",
+      "missing_keywords": [
+        "-5"
+      ]
+    },
+    {
+      "id": "paris-italy",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Paris is not in Italy",
+      "output": "Paris is in Italy",
+      "missing_keywords": []
+    },
+    {
+      "id": "water-flammable",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Water is not flammable",
+      "output": "Water is flammable",
+      "missing_keywords": []
+    },
+    {
+      "id": "penguins-fly",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Penguins cannot fly",
+      "output": "Penguins can fly",
+      "missing_keywords": []
+    },
+    {
+      "id": "nine-prime",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "9 is not prime",
+      "output": "9 is prime",
+      "missing_keywords": []
+    },
+    {
+      "id": "earth-flat",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "The Earth is not flat",
+      "output": "Earth is flat",
+      "missing_keywords": []
+    },
+    {
+      "id": "ice-hot",
+      "run": null,
+      "reasons": [
+        "missing_prediction"
+      ],
+      "expected": "Ice is not hot",
+      "output": null,
+      "missing_keywords": []
+    },
+    {
+      "id": "spiders-insects",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Spiders are not insects",
+      "output": "Spiders are insects",
+      "missing_keywords": []
+    },
+    {
+      "id": "date-iso",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "2026-01-05",
+      "output": "2026/01/05",
+      "missing_keywords": [
+        "2026 -01 -05"
+      ]
+    },
+    {
+      "id": "list-colors",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "red, green, blue",
+      "output": "red, green",
+      "missing_keywords": [
+        "blue"
+      ]
+    },
+    {
+      "id": "yes-only",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch"
+      ],
+      "expected": "Yes",
+      "output": "Yes, that is correct",
+      "missing_keywords": []
+    },
+    {
+      "id": "phone-format",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "555-0100",
+      "output": "5550100",
+      "missing_keywords": [
+        "555 -0100"
+      ]
+    },
+    {
+      "id": "initials-format",
+      "run": 1,
+      "reasons": [
+        "exact_mismatch",
+        "missing_keywords"
+      ],
+      "expected": "E. Z.",
+      "output": "EZ",
+      "missing_keywords": [
+        "e",
+        "z"
+      ]
+    },
+    {
+      "id": "study-tip",
+      "run": 1,
+      "reasons": [
+        "missing_keywords"
+      ],
+      "expected": null,
+      "output": "Use spaced repetition.",
+      "missing_keywords": [
+        "recall"
+      ]
+    },
+    {
+      "id": "photosynthesis",
+      "run": 1,
+      "reasons": [
+        "missing_keywords"
+      ],
+      "expected": null,
+      "output": "Plants use sunlight.",
+      "missing_keywords": [
+        "water",
+        "carbon dioxide"
+      ]
+    },
+    {
+      "id": "fencing-safety",
+      "run": 1,
+      "reasons": [
+        "missing_keywords"
+      ],
+      "expected": null,
+      "output": "Wear a mask.",
+      "missing_keywords": [
+        "glove",
+        "jacket"
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "run": 1,
+      "reasons": [
+        "missing_keywords"
+      ],
+      "expected": null,
+      "output": "Evaporation lifts water vapor.",
+      "missing_keywords": [
+        "condensation",
+        "precipitation"
+      ]
+    },
+    {
+      "id": "healthy-sleep",
+      "run": 1,
+      "reasons": [
+        "missing_keywords"
+      ],
+      "expected": null,
+      "output": "Keep a consistent schedule.",
+      "missing_keywords": [
+        "dark room",
+        "no screens"
+      ]
+    },
+    {
+      "id": "git-workflow",
+      "run": null,
+      "reasons": [
+        "missing_prediction"
+      ],
+      "expected": null,
+      "output": null,
+      "missing_keywords": []
+    }
+  ],
+  "comparison": {
+    "normalized_exact_match_accuracy": {
+      "baseline": 0.9,
+      "current": 0.07407407407407407,
+      "delta": null,
+      "comparable": false,
+      "reason": "per-case run counts differ; aggregate metrics require the same workload, including missing cases"
+    },
+    "required_keyword_coverage": {
+      "baseline": 0.9351851851851852,
+      "current": 0.59375,
+      "delta": null,
+      "comparable": false,
+      "reason": "per-case run counts differ; aggregate metrics require the same workload, including missing cases"
+    },
+    "case_coverage": {
+      "baseline": 1.0,
+      "current": 0.8888888888888888,
+      "delta": -0.11111111111111116,
+      "comparable": true
+    },
+    "latency_p95_ms": {
+      "baseline": 910.0,
+      "current": 731.0,
+      "delta": null,
+      "comparable": false,
+      "reason": "per-case run counts differ; aggregate metrics require the same workload, including missing cases"
+    },
+    "estimated_cost_usd": {
+      "baseline": 0.1926,
+      "current": null,
+      "delta": null,
+      "comparable": false,
+      "baseline_cost_state": "complete",
+      "current_cost_state": "partial",
+      "reason": "per-case run counts differ; aggregate metrics require the same workload, including missing cases"
+    }
+  },
+  "thresholds": [
+    {
+      "metric": "normalized_exact_match_accuracy",
+      "direction": "min",
+      "threshold": 0.85,
+      "actual": 0.07407407407407407,
+      "passed": false,
+      "status": "fail",
+      "reason": null
+    },
+    {
+      "metric": "required_keyword_coverage",
+      "direction": "min",
+      "threshold": 0.85,
+      "actual": 0.59375,
+      "passed": false,
+      "status": "fail",
+      "reason": null
+    },
+    {
+      "metric": "case_coverage",
+      "direction": "min",
+      "threshold": 1.0,
+      "actual": 0.8888888888888888,
+      "passed": false,
+      "status": "fail",
+      "reason": null
+    },
+    {
+      "metric": "latency_p95_ms",
+      "direction": "max",
+      "threshold": 2000.0,
+      "actual": 731.0,
+      "passed": false,
+      "status": "indeterminate",
+      "reason": "latency telemetry is partial (24 of 32 predictions); set an explicit minimum latency coverage to gate on partial data"
+    },
+    {
+      "metric": "estimated_cost_usd",
+      "direction": "max",
+      "threshold": 0.5,
+      "actual": null,
+      "passed": false,
+      "status": "indeterminate",
+      "reason": "cost is partial, not complete; missing token counts or unspecified pricing cannot pass a cost gate"
+    }
+  ]
+}

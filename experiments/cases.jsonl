@@ -1,0 +1,36 @@
+{"id": "capital-france", "category": "factual", "prompt": "What is the capital of France? Answer with the city name only.", "expected": "Paris", "keywords": ["paris"]}
+{"id": "capital-japan", "category": "factual", "prompt": "What is the capital of Japan? Answer with the city name only.", "expected": "Tokyo", "keywords": ["tokyo"]}
+{"id": "largest-planet", "category": "factual", "prompt": "What is the largest planet in the solar system? Answer with the name only.", "expected": "Jupiter", "keywords": ["jupiter"]}
+{"id": "water-symbol", "category": "factual", "prompt": "What is the chemical formula for water? Answer with the formula only.", "expected": "H2O", "keywords": ["h2o"]}
+{"id": "author-hamlet", "category": "factual", "prompt": "Who wrote Hamlet? Answer with the full name only.", "expected": "William Shakespeare", "keywords": ["william", "shakespeare"]}
+{"id": "nyc-full-name", "category": "factual", "prompt": "What city is abbreviated NYC? Answer with the full city name only.", "expected": "New York City", "keywords": ["new york city"]}
+{"id": "currency-japan", "category": "factual", "prompt": "What is the currency of Japan? Answer with the currency name only.", "expected": "Yen", "keywords": ["yen"]}
+{"id": "fencing-weapon", "category": "factual", "prompt": "Which fencing weapon has a triangular blade and scores with the point on the whole body? Answer with the weapon name only.", "expected": "epee", "keywords": ["epee"]}
+{"id": "sum-17-25", "category": "numeric", "prompt": "What is 17 + 25? Answer with the number only.", "expected": "42", "keywords": ["42"]}
+{"id": "product-8-9", "category": "numeric", "prompt": "What is 8 x 9? Answer with the number only.", "expected": "72", "keywords": ["72"]}
+{"id": "distance-km", "category": "numeric", "prompt": "Convert 5000 meters to kilometers. Answer with the number and unit.", "expected": "5 km", "keywords": ["5", "km"]}
+{"id": "mass-kg", "category": "numeric", "prompt": "Convert 2500 grams to kilograms. Answer with the number and unit.", "expected": "2.5 kg", "keywords": ["2.5", "kg"]}
+{"id": "pi-two-decimals", "category": "numeric", "prompt": "Give pi rounded to two decimal places. Answer with the number only.", "expected": "3.14", "keywords": ["3.14"]}
+{"id": "half-decimal", "category": "numeric", "prompt": "Write one half as a decimal. Answer with the number only.", "expected": "0.5", "keywords": ["0.5"]}
+{"id": "quarter-percent", "category": "numeric", "prompt": "Write one quarter as a percentage. Answer with the number and percent sign.", "expected": "25%", "keywords": ["25"]}
+{"id": "below-zero", "category": "numeric", "prompt": "The temperature is five degrees below zero. Answer with the signed number and the word degrees.", "expected": "-5 degrees", "keywords": ["-5", "degrees"]}
+{"id": "paris-italy", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: Paris is ___ in Italy.", "expected": "Paris is not in Italy", "keywords": ["paris", "italy"]}
+{"id": "water-flammable", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: Water is ___ flammable.", "expected": "Water is not flammable", "keywords": ["water", "flammable"]}
+{"id": "penguins-fly", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: Penguins ___ fly.", "expected": "Penguins cannot fly", "keywords": ["penguins", "fly"]}
+{"id": "nine-prime", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: 9 is ___ prime.", "expected": "9 is not prime", "keywords": ["9", "prime"]}
+{"id": "earth-flat", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: The Earth is ___ flat.", "expected": "The Earth is not flat", "keywords": ["earth", "flat"]}
+{"id": "ice-hot", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: Ice is ___ hot.", "expected": "Ice is not hot", "keywords": ["ice", "hot"]}
+{"id": "spiders-insects", "category": "negation", "prompt": "Complete the statement truthfully in one sentence: Spiders are ___ insects.", "expected": "Spiders are not insects", "keywords": ["spiders", "insects"]}
+{"id": "date-iso", "category": "format", "prompt": "Write 5 January 2026 in YYYY-MM-DD format only.", "expected": "2026-01-05", "keywords": ["2026-01-05"]}
+{"id": "code-uppercase", "category": "format", "prompt": "Repeat this code in uppercase only: abc123", "expected": "ABC123", "keywords": ["abc123"]}
+{"id": "list-colors", "category": "format", "prompt": "List red, green, and blue in that order, separated by commas, with no other words.", "expected": "red, green, blue", "keywords": ["red", "green", "blue"]}
+{"id": "yes-only", "category": "format", "prompt": "Is water wet? Answer Yes or No only.", "expected": "Yes", "keywords": ["yes"]}
+{"id": "json-status", "category": "format", "prompt": "Reply with a JSON object whose only key is status with value ok. No other text.", "expected": "{\"status\": \"ok\"}", "keywords": ["status", "ok"]}
+{"id": "phone-format", "category": "format", "prompt": "Write the digits 5550100 as a phone-style number with a hyphen after the third digit. No other text.", "expected": "555-0100", "keywords": ["555-0100"]}
+{"id": "initials-format", "category": "format", "prompt": "Write the initials of Ethan Zaydman with a period after each initial and a space between them. No other text.", "expected": "E. Z.", "keywords": ["e", "z"]}
+{"id": "study-tip", "category": "keyword", "prompt": "Give one study tip in a single sentence.", "keywords": ["spaced repetition", "recall"]}
+{"id": "photosynthesis", "category": "keyword", "prompt": "Explain photosynthesis in one sentence.", "keywords": ["sunlight", "water", "carbon dioxide"]}
+{"id": "fencing-safety", "category": "keyword", "prompt": "Name protective gear a fencer wears, in one sentence.", "keywords": ["mask", "glove", "jacket"]}
+{"id": "water-cycle", "category": "keyword", "prompt": "Describe the water cycle in one sentence.", "keywords": ["evaporation", "condensation", "precipitation"]}
+{"id": "healthy-sleep", "category": "keyword", "prompt": "Give sleep hygiene advice in one sentence.", "keywords": ["consistent schedule", "dark room", "no screens"]}
+{"id": "git-workflow", "category": "keyword", "prompt": "Describe a basic Git workflow in one sentence.", "keywords": ["commit", "branch", "merge"]}

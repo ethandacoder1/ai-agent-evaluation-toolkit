@@ -1,0 +1,36 @@
+{"id": "capital-france", "output": "Paris", "latency_ms": 610, "input_tokens": 16, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "capital-japan", "output": "Tokyo", "latency_ms": 604, "input_tokens": 16, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "largest-planet", "output": "Jupiter", "latency_ms": 682, "input_tokens": 19, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "water-symbol", "output": "H2O", "latency_ms": 652, "input_tokens": 18, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "author-hamlet", "output": "William Shakespeare", "latency_ms": 550, "input_tokens": 13, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "nyc-full-name", "output": "NYC", "latency_ms": 634, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "currency-japan", "output": "Yen", "latency_ms": 634, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "fencing-weapon", "output": "épée", "latency_ms": 970, "input_tokens": 31, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "sum-17-25", "output": "forty two", "latency_ms": 526, "input_tokens": 12, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "product-8-9", "output": "72", "latency_ms": 496, "input_tokens": 11, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "distance-km", "output": "5 km", "latency_ms": 658, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "mass-kg", "output": "2.5 kg", "latency_ms": 646, "input_tokens": 17, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "pi-two-decimals", "output": "3.14", "latency_ms": 640, "input_tokens": 17, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "half-decimal", "output": "0.5", "latency_ms": 580, "input_tokens": 15, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "quarter-percent", "output": "25%", "latency_ms": 688, "input_tokens": 19, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "below-zero", "output": "-5 degrees", "latency_ms": 826, "input_tokens": 24, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "paris-italy", "output": "Paris is not in Italy", "latency_ms": 748, "input_tokens": 19, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "water-flammable", "output": "Water is not flammable", "latency_ms": 736, "input_tokens": 19, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "penguins-fly", "output": "Penguins cannot fly", "latency_ms": 682, "input_tokens": 17, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "nine-prime", "output": "9 is not prime", "latency_ms": 688, "input_tokens": 17, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "earth-flat", "output": "Earth is not flat", "latency_ms": 730, "input_tokens": 19, "output_tokens": 5, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "ice-hot", "output": "Ice is not hot", "latency_ms": 688, "input_tokens": 17, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "spiders-insects", "output": "Spiders are not insects", "latency_ms": 742, "input_tokens": 19, "output_tokens": 6, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "date-iso", "output": "2026-01-05", "latency_ms": 520, "input_tokens": 12, "output_tokens": 3, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "code-uppercase", "output": "ABC123", "latency_ms": 490, "input_tokens": 11, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "list-colors", "output": "red, green, blue", "latency_ms": 766, "input_tokens": 21, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "yes-only", "output": "Yes", "latency_ms": 454, "input_tokens": 9, "output_tokens": 1, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "json-status", "output": "{\"status\": \"ok\"}", "latency_ms": 730, "input_tokens": 20, "output_tokens": 4, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "phone-format", "output": "555-0100", "latency_ms": 838, "input_tokens": 25, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "initials-format", "output": "E. Z.", "latency_ms": 910, "input_tokens": 28, "output_tokens": 2, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "study-tip", "output": "Use spaced repetition; test yourself with recall.", "latency_ms": 586, "input_tokens": 10, "output_tokens": 13, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "photosynthesis", "output": "Plants use sunlight; they take in water; they absorb carbon dioxide.", "latency_ms": 652, "input_tokens": 10, "output_tokens": 17, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "fencing-safety", "output": "Wear a mask; wear a glove; wear a jacket.", "latency_ms": 700, "input_tokens": 14, "output_tokens": 11, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "water-cycle", "output": "Evaporation lifts water vapor; condensation forms clouds; precipitation falls as rain.", "latency_ms": 664, "input_tokens": 11, "output_tokens": 22, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "healthy-sleep", "output": "Keep a consistent schedule; sleep in a dark room.", "latency_ms": 634, "input_tokens": 11, "output_tokens": 13, "model": "synthetic-rule-based", "config": "config-a-careful"}
+{"id": "git-workflow", "output": "Work on a branch; commit often; merge when ready.", "latency_ms": 658, "input_tokens": 12, "output_tokens": 13, "model": "synthetic-rule-based", "config": "config-a-careful"}
