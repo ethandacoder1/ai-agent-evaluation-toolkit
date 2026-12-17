@@ -1,0 +1,52 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: CLI smoke tests (markdown, JSON, CSV, threshold gates)
+        run: |
+          python -m eval_toolkit examples/cases.jsonl examples/predictions.jsonl \
+            --input-price-per-1k 0.15 --output-price-per-1k 0.60 > /tmp/report.md
+          python -m eval_toolkit examples/cases.jsonl examples/predictions.jsonl \
+            --format json > /tmp/report.json
+          python -m eval_toolkit examples/cases.jsonl examples/predictions.jsonl \
+            --format csv > /tmp/report.csv
+          python -m eval_toolkit examples/cases.jsonl examples/predictions.jsonl \
+            --min-normalized-exact-match 0.5 --min-case-coverage 1.0 \
+            --min-required-keyword-coverage 0.8 --min-repeatability 0.5 \
+            --max-p95-latency-ms 1000
+          python -c "import json; json.load(open('/tmp/report.json'))"
+      - name: Build wheel and smoke test the installed package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip wheel . --no-deps --wheel-dir /tmp/dist
+          python -m venv /tmp/agent-eval-venv
+          /tmp/agent-eval-venv/bin/python -m pip install /tmp/dist/*.whl
+          cd /tmp
+          /tmp/agent-eval-venv/bin/agent-eval --help
+          /tmp/agent-eval-venv/bin/agent-eval \
+            "$GITHUB_WORKSPACE/examples/cases.jsonl" \
+            "$GITHUB_WORKSPACE/examples/predictions.jsonl" \
+            --input-price-per-1k 0.15 --output-price-per-1k 0.60 \
+            --output /tmp/installed-report.md
+          /tmp/agent-eval-venv/bin/python -m eval_toolkit \
+            "$GITHUB_WORKSPACE/examples/cases.jsonl" \
+            "$GITHUB_WORKSPACE/examples/predictions.jsonl" --format json \
+            > /tmp/installed-report.json
+          python -c "import json; r=json.load(open('/tmp/installed-report.json')); assert r['schema_version']==2"
+          grep -q "Required-keyword coverage" /tmp/installed-report.md
